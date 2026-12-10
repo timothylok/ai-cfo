@@ -37,7 +37,7 @@ Vision: become the financial operating system for SMEs, giving every owner CFO-l
 - Security and least privilege are a core differentiator from day one: read-only access by default, encrypted data, tenant isolation, audit logs, NZ/AU compliance options.
 
 ## This repo: prototype scope
-A 4-hour prototype on Vercel's free tier. It skips Xero and uses mock data for one fictional company (Kauri Ridge Construction Ltd). Live at https://ai-cfo-steel.vercel.app.
+A 4-hour prototype on Vercel's free tier. It skips Xero and uses mock data for one fictional company (Kea Construction Ltd). Live at https://ai-cfo-steel.vercel.app.
 - See `MVP.md` for scope (in and out) and success criteria, and `techstack.md` for the stack.
 - Design rule: every number comes from the pure calculation layer (`src/lib/finance.ts`). The AI calls it as tools and only narrates results; it must never invent figures.
 - Design rule: chat and the board pack must keep working with a rule-based fallback (`src/lib/fallback.ts`) when the AI is unavailable.

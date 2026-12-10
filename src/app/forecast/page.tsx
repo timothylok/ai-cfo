@@ -53,7 +53,7 @@ export default function ForecastPage() {
       </div>
 
       <div className="grid gap-6 lg:grid-cols-3">
-        <div className="card space-y-5 p-5">
+        <div className="card min-w-0 space-y-5 p-5">
           <h2 className="font-semibold">What if…</h2>
           <Slider label="Sales change" value={s.salesChangePct} min={-40} max={40} step={5} onChange={(v) => set({ salesChangePct: v })} fmt={(v) => `${v > 0 ? "+" : ""}${v}%`} />
           <Slider label="Cost inflation" value={s.costInflationPct} min={0} max={20} step={1} onChange={(v) => set({ costInflationPct: v })} fmt={(v) => `${v}%`} />
@@ -61,13 +61,13 @@ export default function ForecastPage() {
           {s.newHires > 0 && <Slider label="Salary per hire" value={s.hireSalary} min={50_000} max={200_000} step={5_000} onChange={(v) => set({ hireSalary: v })} fmt={nzd} />}
           <Slider label="Equipment purchase" value={s.equipmentPurchase} min={0} max={400_000} step={10_000} onChange={(v) => set({ equipmentPurchase: v })} fmt={nzd} />
           {s.equipmentPurchase > 0 && <Slider label="Purchase month" value={s.equipmentMonth} min={1} max={6} step={1} onChange={(v) => set({ equipmentMonth: v })} fmt={(v) => base.rows[v - 1].month} />}
-          <label className="flex items-center gap-2 text-sm text-slate-600">
-            <input type="checkbox" className="accent-emerald-600" checked={s.collectOverdue} onChange={(e) => set({ collectOverdue: e.target.checked })} />
+          <label className="flex items-start gap-2 text-sm text-slate-600">
+            <input type="checkbox" className="mt-1 shrink-0 accent-emerald-600" checked={s.collectOverdue} onChange={(e) => set({ collectOverdue: e.target.checked })} />
             Collect Coastline's 30+ day overdue invoices ($186k) in {base.rows[1].month}
           </label>
         </div>
 
-        <div className="space-y-6 lg:col-span-2">
+        <div className="min-w-0 space-y-6 lg:col-span-2">
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
             <div className="card p-4"><div className="text-xs text-slate-500">Lowest cash</div><div className="num mt-1 text-xl font-semibold">{nzdK(sc.lowestCash)}</div><div className="text-xs text-slate-500">{sc.lowestCashMonth}</div></div>
             <div className="card p-4"><div className="text-xs text-slate-500">Cash in {sc.rows.at(-1)!.month}</div><div className="num mt-1 text-xl font-semibold">{nzdK(sc.endingCash)}</div><div className={`num text-xs ${delta >= 0 ? "text-emerald-600" : "text-rose-600"}`}>{delta >= 0 ? "+" : ""}{nzdK(delta)} vs base</div></div>

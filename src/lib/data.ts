@@ -2,7 +2,7 @@
 // Deterministic: no randomness, so every visitor sees the same numbers.
 
 export const COMPANY = {
-  name: "Kauri Ridge Construction Ltd",
+  name: "Kea Construction Ltd",
   industry: "Construction (commercial fit-out & residential)",
   location: "Auckland, NZ",
   staff: 28,

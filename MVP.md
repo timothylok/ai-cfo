@@ -4,7 +4,7 @@
 decisions. The demo uses one realistic company; Xero is left out for now.
 
 ## Demo company (mock data)
-**Kauri Ridge Construction Ltd**: fictional, Auckland, 28 staff, about NZ$6M revenue.
+**Kea Construction Ltd**: fictional, Auckland, 28 staff, about NZ$6M revenue.
 24 months of monthly P&L (Dec 2024 to Nov 2026), plus customers, open invoices and bills. All figures are NZD.
 
 Stories seeded in the data for the AI (and the demo) to find:

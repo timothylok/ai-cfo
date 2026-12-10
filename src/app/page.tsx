@@ -44,7 +44,7 @@ export default function Dashboard() {
 
       <div className="card mb-6 flex flex-wrap items-center gap-3 border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
         <span className="text-lg">⚠️</span>
-        <span className="flex-1">
+        <span className="min-w-[14rem] flex-1">
           <b>Your CFO's take:</b> sales are up {pct(k.revenueYoY, 0)}, but gross margin has slipped {marginDrop.toFixed(1)} pts and{" "}
           {nzdK(ar.byCustomer[0].overdue)} is stuck with {ar.byCustomer[0].customer}. Fix pricing and collections before taking on new fixed costs.
         </span>

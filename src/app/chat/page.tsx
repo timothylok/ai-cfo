@@ -86,11 +86,11 @@ export default function ChatPage() {
   }, []);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+    if (messages.length > 0) bottomRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }, [messages, thinking]);
 
   return (
-    <div className="mx-auto flex h-[calc(100vh-3rem)] max-w-3xl flex-col">
+    <div className="mx-auto flex h-[calc(100dvh-10rem)] md:h-[calc(100dvh-3rem)] max-w-3xl flex-col">
       <PageHeader
         title="Ask your CFO"
         subtitle="Ask in plain English. Answers come from your live accounts."
