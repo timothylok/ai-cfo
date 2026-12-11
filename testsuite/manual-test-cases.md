@@ -27,17 +27,17 @@ Base case: lowest cash **$207k in Mar 27**, ending cash **$242k**, 6-month net p
 
 | ID | Steps | Expected (lowest cash · ending cash · status) | Result |
 |---|---|---|---|
-| FC-1 | Open the page, no changes | Base case above; status "Cash stays healthy"; table has 6 rows Dec 26 to May 27 | |
-| FC-2 | Click preset **Hire a project manager** | $163k (Mar 27) · $176k · "Breaches safety buffer" (amber); New hires slider = 1 | |
-| FC-3 | Click **Hire + collect Coastline** | $272k · $362k · "Cash stays healthy"; the Coastline checkbox is ticked | |
-| FC-4 | Click **Sales +20%** | $279k · $410k · healthy | |
-| FC-5 | Click **Cost inflation 8%** | $44k (May 27) · $44k · "Breaches safety buffer" | |
-| FC-6 | Click **Buy a $150k excavator** | $57k (Mar 27) · $92k · "Breaches safety buffer" | |
-| FC-7 | Click **Lose Harbourview (−35%)** | -$53k (May 27) · -$53k · "Cash goes negative" (red) | |
-| FC-8 | Click **Reset** | Back to the base case | |
-| FC-9 | Drag each slider by hand: sales, inflation, hires, equipment | KPI tiles, chart and table update instantly; the "Your scenario" purple line moves against the dashed base line | |
-| FC-10 | Set hires ≥ 1 | A "Salary per hire" slider appears. Set equipment > 0 and a "Purchase month" slider appears | |
-| FC-11 | Tick the Coastline checkbox only | Cash jumps by about $186k from Jan 27; label says "30+ day overdue" | |
+| FC-1 | Open the page, no changes | Base case above; status "Cash stays healthy"; table has 6 rows Dec 26 to May 27 | ✅ Pass (2026-12-11) |
+| FC-2 | Click preset **Hire a project manager** | $163k (Mar 27) · $176k · "Breaches safety buffer" (amber); New hires slider = 1 | ✅ Pass (2026-12-11) |
+| FC-3 | Click **Hire + collect Coastline** | $272k · $362k · "Cash stays healthy"; the Coastline checkbox is ticked | ✅ Pass (2026-12-11) |
+| FC-4 | Click **Sales +20%** | $279k · $410k · healthy | ✅ Pass (2026-12-11) |
+| FC-5 | Click **Cost inflation 8%** | $44k (May 27) · $44k · "Breaches safety buffer" | ✅ Pass (2026-12-11) |
+| FC-6 | Click **Buy a $150k excavator** | $57k (Mar 27) · $92k · "Breaches safety buffer" | ✅ Pass (2026-12-11) |
+| FC-7 | Click **Lose Harbourview (−35%)** | -$53k (May 27) · -$53k · "Cash goes negative" (red) | ✅ Pass (2026-12-11) |
+| FC-8 | Click **Reset** | Back to the base case | ✅ Pass (2026-12-11) |
+| FC-9 | Drag each slider by hand: sales, inflation, hires, equipment | KPI tiles, chart and table update instantly; the "Your scenario" purple line moves against the dashed base line | ✅ Pass (2026-12-11) |
+| FC-10 | Set hires ≥ 1 | A "Salary per hire" slider appears. Set equipment > 0 and a "Purchase month" slider appears | ✅ Pass (2026-12-11) |
+| FC-11 | Tick the Coastline checkbox only | Cash jumps by about $186k from Jan 27; label says "30+ day overdue" | ✅ Pass (2026-12-11) |
 
 ## 4. Ask your CFO (`/chat`)
 Badge top right: **AI mode** (green) until the first failure, then **Rule-based mode (AI offline)** (amber). Until the card is added you will see rule-based mode after the first question.
