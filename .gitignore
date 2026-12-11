@@ -42,3 +42,6 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# local test suite (keeps test-result pushes from triggering deploys)
+/testsuite/
