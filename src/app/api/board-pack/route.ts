@@ -1,5 +1,5 @@
 import { generateText } from "ai";
-import { AI_MODEL, aiConfigured } from "@/lib/ai";
+import { aiConfigured, getModel, modelProviderOptions } from "@/lib/ai";
 import { getAlerts, getExpenseTrends, getKpis, getSnapshot, hireAffordability, nzdK, pct } from "@/lib/finance";
 import { COMPANY } from "@/lib/data";
 
@@ -34,7 +34,8 @@ export async function POST() {
   if (aiConfigured()) {
     try {
       const { text } = await generateText({
-        model: AI_MODEL,
+        model: getModel(),
+        providerOptions: modelProviderOptions(),
         maxOutputTokens: 1400,
         instructions: `You are the CFO of ${COMPANY.name}, writing the narrative section of the monthly board pack. Use ONLY the numbers in the JSON provided and do not invent figures. NZD. Format money as $245k / $6.84M.
 Output markdown with exactly these H3 sections: "### Executive summary" (one paragraph), "### Performance commentary" (4 bullets: revenue, margin, overheads, working capital), "### Key risks" (bullets), "### Recommendations for the board" (numbered list of 4-5 concrete actions, including a view on the proposed $120k project-manager hire based on hireAffordability). Under 450 words. Direct, board-level tone.`,

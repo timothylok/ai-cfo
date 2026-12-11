@@ -38,6 +38,17 @@ export default function ChatPage() {
   const [input, setInput] = useState("");
   const [offline, setOffline] = useState(false);
   const [thinking, setThinking] = useState(false);
+  const [modelName, setModelName] = useState<string | null>(null);
+
+  useEffect(() => {
+    fetch("/api/model")
+      .then((r) => r.json())
+      .then((d: { configured: boolean; model: string }) => {
+        setModelName(d.model);
+        if (!d.configured) setOffline(true);
+      })
+      .catch(() => {});
+  }, []);
   const messagesRef = useRef<UIMessage[]>([]);
   const bottomRef = useRef<HTMLDivElement>(null);
 
@@ -97,7 +108,7 @@ export default function ChatPage() {
         right={
           <div className="flex items-center gap-3">
             <span className={`rounded-full px-2.5 py-1 text-xs ${offline ? "bg-amber-100 text-amber-800" : "bg-emerald-100 text-emerald-800"}`}>
-              {offline ? "Rule-based mode (AI offline)" : "AI mode"}
+              {offline ? "Rule-based mode (AI offline)" : `AI Mode: ${modelName ?? "…"}`}
             </span>
             {messages.length > 0 && (
               <button onClick={() => setMessages([])} className="text-xs text-slate-500 hover:text-slate-900">New chat</button>

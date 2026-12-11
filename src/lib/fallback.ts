@@ -4,7 +4,7 @@ import {
   forecast, getAgedReceivables, getAlerts, getCustomers, getExpenseTrends, getKpis, hireAffordability, nzd, nzdK, pct,
 } from "./finance";
 
-function parseMoney(q: string): number | null {
+export function parseMoney(q: string): number | null {
   const m = q.match(/\$?\s?(\d+(?:[.,]\d+)?)\s?(k|K|m|M)?/);
   if (!m) return null;
   let n = parseFloat(m[1].replace(",", ""));
