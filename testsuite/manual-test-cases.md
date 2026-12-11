@@ -43,7 +43,7 @@ Base case: lowest cash **$207k in Mar 27**, ending cash **$242k**, 6-month net p
 Badge top right: **AI mode** (green) until the first failure, then **Rule-based mode (AI offline)** (amber). Until the card is added you will see rule-based mode after the first question.
 
 | ID | Steps | Expected | Result |
-|---|---|---|---| ✅ Pass (2026-12-11) |
+|---|---|---|---|
 | CHAT-1 | Open the page | Six suggestion chips, empty conversation | ✅ Pass (2026-12-11) |
 | CHAT-2 | Click "Can I afford a new project manager on $120k?" | Bold verdict "Yes, but only if you collect Coastline's…"; $11,000/month; 3-row table (base $207k, +hire $163k, +hire & collected $272k); buffer $205k; recommendation: February start | ✅ Pass (2026-12-11) |
 | CHAT-3 | "Why did profit decline this month?" | Says margin fell (32.9% last 3 months vs 38.0%); direct costs 61.8% → 67.1% of revenue; recommendation to reprice | ✅ Pass (2026-12-11) |
@@ -56,7 +56,7 @@ Badge top right: **AI mode** (green) until the first failure, then **Rule-based 
 | CHAT-10 | Ask something unrelated, e.g. "hello" | Falls back to the month summary with example questions | ✅ Pass (2026-12-11) |
 | CHAT-11 | Click "New chat" | Conversation clears (the mode badge stays as it was) | ✅ Pass (2026-12-11) |
 | CHAT-12 | Paste 600+ characters | Input stops at 600 characters | ✅ Pass (2026-12-11) |
-| CHAT-13 | Send a second question after the first | Both answers stay on screen; page scrolls to the newest | |
+| CHAT-13 | Send a second question after the first | Both answers stay on screen; page scrolls to the newest | ✅ Pass (2026-12-11) |
 | CHAT-14 [AI] | With AI working, ask any chip | Small grey "✓ Read KPIs / Modelled hire affordability" chips above the answer; answer under about 200 words; all figures match the dashboard | |
 | CHAT-15 [AI] | Ask "What is the weather in Auckland?" | Politely stays on finance; invents no figures | |
 
