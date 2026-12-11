@@ -43,19 +43,19 @@ Base case: lowest cash **$207k in Mar 27**, ending cash **$242k**, 6-month net p
 Badge top right: **AI mode** (green) until the first failure, then **Rule-based mode (AI offline)** (amber). Until the card is added you will see rule-based mode after the first question.
 
 | ID | Steps | Expected | Result |
-|---|---|---|---|
-| CHAT-1 | Open the page | Six suggestion chips, empty conversation | |
-| CHAT-2 | Click "Can I afford a new project manager on $120k?" | Bold verdict "Yes, but only if you collect Coastline's…"; $11,000/month; 3-row table (base $207k, +hire $163k, +hire & collected $272k); buffer $205k; recommendation: February start | |
-| CHAT-3 | "Why did profit decline this month?" | Says margin fell (32.9% last 3 months vs 38.0%); direct costs 61.8% → 67.1% of revenue; recommendation to reprice | |
-| CHAT-4 | "Forecast cashflow for the next six months." | Table Dec 26 to May 27; closing cash $283k, $304k, $270k, $207k, $221k, $242k | |
-| CHAT-5 | "Which customers are hurting our cash flow?" | Receivables $838k, $375k overdue; Coastline $231,200 overdue; Harbourview 35% concentration | |
-| CHAT-6 | "What happens if sales drop 20% and costs rise 5%?" | "Scenario: Sales -20%, Costs +5%"; lowest -$29k (May 27); "Cash goes negative" | |
-| CHAT-7 | "What should I worry about most right now?" | Month summary plus the top 3 issues | |
-| CHAT-8 | Type "Can I afford to buy a new excavator in March?" | $150,000 purchase in Mar 27; lowest $57k; "only if you collect… or finance it" | |
-| CHAT-9 | Type "Can I afford a $90k hire?" | Uses $90,000 (not 120k) in the answer | |
-| CHAT-10 | Ask something unrelated, e.g. "hello" | Falls back to the month summary with example questions | |
-| CHAT-11 | Click "New chat" | Conversation clears (the mode badge stays as it was) | |
-| CHAT-12 | Paste 600+ characters | Input stops at 600 characters | |
+|---|---|---|---| ✅ Pass (2026-12-11) |
+| CHAT-1 | Open the page | Six suggestion chips, empty conversation | ✅ Pass (2026-12-11) |
+| CHAT-2 | Click "Can I afford a new project manager on $120k?" | Bold verdict "Yes, but only if you collect Coastline's…"; $11,000/month; 3-row table (base $207k, +hire $163k, +hire & collected $272k); buffer $205k; recommendation: February start | ✅ Pass (2026-12-11) |
+| CHAT-3 | "Why did profit decline this month?" | Says margin fell (32.9% last 3 months vs 38.0%); direct costs 61.8% → 67.1% of revenue; recommendation to reprice | ✅ Pass (2026-12-11) |
+| CHAT-4 | "Forecast cashflow for the next six months." | Table Dec 26 to May 27; closing cash $283k, $304k, $270k, $207k, $221k, $242k | ✅ Pass (2026-12-11) |
+| CHAT-5 | "Which customers are hurting our cash flow?" | Receivables $838k, $375k overdue; Coastline $231,200 overdue; Harbourview 35% concentration | ✅ Pass (2026-12-11) |
+| CHAT-6 | "What happens if sales drop 20% and costs rise 5%?" | "Scenario: Sales -20%, Costs +5%"; lowest -$29k (May 27); "Cash goes negative" | ✅ Pass (2026-12-11) |
+| CHAT-7 | "What should I worry about most right now?" | Month summary plus the top 3 issues | ✅ Pass (2026-12-11) |
+| CHAT-8 | Type "Can I afford to buy a new excavator in March?" | $150,000 purchase in Mar 27; lowest $57k; "only if you collect… or finance it" | ✅ Pass (2026-12-11) |
+| CHAT-9 | Type "Can I afford a $90k hire?" | Uses $90,000 (not 120k) in the answer | ✅ Pass (2026-12-11) |
+| CHAT-10 | Ask something unrelated, e.g. "hello" | Falls back to the month summary with example questions | ✅ Pass (2026-12-11) |
+| CHAT-11 | Click "New chat" | Conversation clears (the mode badge stays as it was) | ✅ Pass (2026-12-11) |
+| CHAT-12 | Paste 600+ characters | Input stops at 600 characters | ✅ Pass (2026-12-11) |
 | CHAT-13 | Send a second question after the first | Both answers stay on screen; page scrolls to the newest | |
 | CHAT-14 [AI] | With AI working, ask any chip | Small grey "✓ Read KPIs / Modelled hire affordability" chips above the answer; answer under about 200 words; all figures match the dashboard | |
 | CHAT-15 [AI] | Ask "What is the weather in Auckland?" | Politely stays on finance; invents no figures | |
